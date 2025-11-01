@@ -1,0 +1,24 @@
+body{
+    /*color:blue;*/
+    background-color:rgb(206, 44, 157);
+    color:blue;
+
+}
+header{
+    background-color:#3fbac1;
+    color:rgb(180, 180, 222);
+
+}
+.div{
+    /* max-width:200px; */
+    text-align:center;
+}
+.about-me{
+    background-color:aquamarine;
+}
+.centered{
+    text-align:center;
+}
+footer{
+    background: color #2f842f;
+}
